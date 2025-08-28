@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <form action="" class="reg">
+        <fieldset>
+            <legend>Account Details</legend>
+            <label for="fullname">Name *</label><br>
+            <input type="text" name="fullname" placeholder="Enter your name"><br>
+            <br>
+
+            <label for="fullname">Father Name *</label><br>
+            <input type="text" name="fullname" placeholder="Enter your Father name"><br>
+            <br>
+
+            <label for="username">UserName *</label><br>
+            <input type="text" name="username" placeholder="Enter your username"><br>
+            <br>
+
+             <label for="email">Email *</label><br>
+            <input type="email" name="email"><br>
+            <br>
+
+             <label for="phonenumber">Phone *</label><br>
+            <input type="tel" name="phone" placeholder="0300-1234567"><br>
+            <br>
+
+             <label for="password">Password *</label><br>
+            <input type="password" name="password" placeholder="Enter your Password"><br>
+            <br>
+
+            <label for="confirm">Confirm Password *</label><br>
+            <input type="password" name="confirm" placeholder="Enter your Password"><br>
+            <br>
+        </fieldset>
+
+
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            
+            <label for="dob">Date Of Birth *</label><br>
+            <input type="date" class="dob" required>
+            <br>
+            <br>
+
+           <span>Gender *</span><br>
+           <input type="radio" name="gender" id="male" value="male" required >
+           <label for="male">Male</label>
+           <input type="radio" name="gender" id="female" value="female" required>
+           <label for="female">FeMale</label>
+           <input type="radio" name="gender" id="other" value="other">
+           <label for="other">Other</label>
+            <br>
+            <br>
+
+            <label for="country">Country *</label><br>
+            <select name="country" id="country">
+        <option value="">Select your country</option>
+        <option value="pakistan">Pakistan</option>
+        <option value="india">India</option>
+        <option value="bangladesh">Bangladesh</option>
+        <option value="afghanistan">Afghanistan</option>
+        <option value="saudi arabia">Saudi Arabia</option>
+        <option value="united arab emirates">United Arab Emirates</option>
+        <option value="united states">United States</option>
+        <option value="united Kingdom">United Kingdom</option>
+        <option value="canada">Canada</option>
+        <option value="australia">Australia</option>
+        <optgroup label="Asia">
+                    <option value="pakistan">Pakistan</option>
+        <option value="india">India</option>
+        <option value="bangladesh">Bangladesh</option>
+        <option value="afghanistan">Afghanistan</option>
+        <option value="saudi arabia">Saudi Arabia</option>
+        </optgroup>
+        <option value="other">Other</option>
+            </select><br>
+            <br>
+
+            
+
+            <label for="address">Address *</label>
+            <address>
+                <input type="address" placeholder="Enter your address">
+            </address>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Qualification</legend>
+             <label for="country">Qualification *</label><br>
+             <select name="" id="">
+                <option value="">Select</option>
+               <option value="matric">Matric</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="bachlor">Bachlor</option>
+                 <option value="ma.phil">M.Phil</option>
+             </select>
+        </fieldset>
+
+
+
+
+
+        <fieldset>
+            <legend>Preference</legend>
+
+            <label for="file">Profile Photo *</label><br>
+            <input type="file" value="avatar" accept="image" >
+            <br>
+<br>
+            <label for="newsletter">
+                <input type="checkbox" id="newsletter"> Subscribe to newsletter
+
+            </label>
+<br>
+<br>
+            <label for="terms">
+                <input type="checkbox" value="terms">   I agree to the Terms & Conditions *
+
+            </label>
+        </fieldset>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+    
+</body>
+</html>
